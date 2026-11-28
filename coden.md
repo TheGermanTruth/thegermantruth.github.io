@@ -109,7 +109,7 @@ Zu seinen bekanntesten Programmen und Spielen unter dem Namen SicSac Software ge
 <div class="section one-column" align="center" markdown="1">
 
 <iframe
-  src="./bouncing-ball.html"
+  src="bouncing-ball.html"
   width="540"
   height="760"
   style="border: 0; max-width: 100%;"
